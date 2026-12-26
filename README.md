@@ -25,6 +25,25 @@ I build machine learning, NLP and deep learning projects, and I mentor live data
 
 **Also live:** [FII/DII analytics](https://fii-dii-ds.streamlit.app/) · [Sensex prediction](https://slytherinsoul.streamlit.app/) · [Greeting card writer](https://greeting-cards.streamlit.app/)
 
+## Inside my current build
+
+<img src="pipeline.svg" alt="Contract Review Agent pipeline. Built: parsing, injection check, clause splitting, hybrid retrieval. Planned: quote extraction, quote verification, risk rating, report." width="100%">
+
+## Recently updated
+
+<!--RECENT:START-->
+<!--RECENT:END-->
+
+<details>
+<summary><b>Experience and certifications</b></summary>
+
+- **Jr. Data Scientist, ExcelR Solutions** (Jun 2025 to present): mentoring live data science projects.
+- **Data Science Intern, AI Variant** (Jun 2024 to Feb 2025): model building, EDA and Power BI dashboards.
+- Data Science and Data Analysis certifications, ExcelR (2024).
+- Generative AI certification, ExcelR (Nov 2025 to Jul 2026).
+
+</details>
+
 ## Tech stack
 
 **Languages**<br>
@@ -42,6 +61,8 @@ I build machine learning, NLP and deep learning projects, and I mentor live data
 ## Coding activity
 
 <div align="center">
+
+<img src="snake.svg" alt="Snake eating my contribution graph" width="100%">
 
 <img src="profile-3d-contrib/profile-night-green.svg" alt="3D view of my GitHub contributions" width="100%">
 

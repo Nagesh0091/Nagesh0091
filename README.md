@@ -32,6 +32,11 @@ I build machine learning, NLP and deep learning projects, and I mentor live data
 ## Recently updated
 
 <!--RECENT:START-->
+- [FII_DII_DATA_COLLECTION](https://github.com/Nagesh0091/FII_DII_DATA_COLLECTION) · Python · 2026-12-24
+- [CERTIFICATES-](https://github.com/Nagesh0091/CERTIFICATES-) · Docs · 2026-12-12
+- [CONTRACT_REVIEW_AGENT](https://github.com/Nagesh0091/CONTRACT_REVIEW_AGENT) · Python · 2026-12-10
+- [ai-engineering-analytics-workspace](https://github.com/Nagesh0091/ai-engineering-analytics-workspace) · Docs · 2026-12-07
+- [GEN_AI_ASSIGNMENTSS](https://github.com/Nagesh0091/GEN_AI_ASSIGNMENTSS) · Jupyter Notebook · 2026-11-26
 <!--RECENT:END-->
 
 <details>

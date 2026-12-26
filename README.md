@@ -1,15 +1,52 @@
-# 💫 About Me:
-Hi, I’m Nagesh Agrawal an aspiring Data Scientist passionate about building intelligent systems using Machine Learning, NLP, Deep Learning, and Generative AI. I enjoy transforming raw data into meaningful insights and developing real-world AI solutions.<br><br>🔬 Currently working as Jr. Data Scientist mentoring students and reviewing 60+ projects daily<br><br>🤖 Experienced in ML, NLP, Deep Learning, and Data Visualization<br><br>📊 Skilled at debugging, model optimization, and project architecture<br><br>🚀 Exploring Generative AI & Large Language Models<br><br>🛠 Tech Stack<br><br>Languages: Python, R, SQL<br>Data Analysis: Pandas, NumPy, Statsmodels, Sweetviz, AutoViz<br>Visualization: Matplotlib, Seaborn, Plotly, Power BI<br>ML/NLP: Scikit-learn, TextBlob, VADER, OpenCV<br>Deep Learning: TensorFlow, PyTorch, Keras<br>Tools: VS Code, Jupyter, MySQL Workbench, Databricks<br>Frameworks: Streamlit<br>Concepts: OOP, Feature Engineering, Model Evaluation<br><br>📌 Featured Projects<br><br>Sentiment Analysis (Amazon Reviews): NLP model using TF-IDF + ML algorithms<br><br>Emotion Detection (CNN): Real-time facial emotion classifier<br><br>Bike Rental Prediction: Regression model for demand forecasting<br><br>Netflix Dashboard: Interactive visualization dashboard<br><br>🌍 Connect With Me<br><br>📧 nageshagrawal0504@gmail.com<br><br>💼 LinkedIn: linkedin.com/in/nagesh-agrawal<br><br>💻 GitHub: github.com/Nagesh0091
+<div align="center">
 
+<img src="assets/banner.svg" alt="Nagesh Agrawal, Jr. Data Scientist and Project Mentor at ExcelR. Machine learning, NLP and GenAI." width="100%">
 
-# 💻 Tech Stack:
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Nagesh0091&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Nagesh0091&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Nagesh0091&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nagesh.agrawal0504.workers.dev/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nagesh-agrawal-3b0922260/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nageshagrawal0504@gmail.com)
 
----
-[![](https://visitcount.itsvg.in/api?id=Nagesh0091&icon=0&color=0)](https://visitcount.itsvg.in)
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About me
+
+I build machine learning, NLP and deep learning projects, and I mentor live data science teams at ExcelR, from project architecture to evaluation. Right now I’m going deeper into LLMs, RAG and agentic AI.
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/Nagesh0091/CONTRACT_REVIEW_AGENT"><img src="assets/contract.svg" alt="Contract Review Agent" width="100%"></a><br><a href="https://github.com/Nagesh0091/CONTRACT_REVIEW_AGENT">Code</a></td>
+<td width="50%" align="center"><a href="https://github.com/Nagesh0091/FII_DII_DATA_COLLECTION"><img src="assets/fiidii.svg" alt="FII/DII Market Dashboard" width="100%"></a><br><a href="https://fii-dii.streamlit.app/">Live demo</a> · <a href="https://github.com/Nagesh0091/FII_DII_DATA_COLLECTION">Code</a></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/Nagesh0091/sentiment-analysis"><img src="assets/sentiment.svg" alt="Amazon Review Sentiment" width="100%"></a><br><a href="https://sentiment-analysis-4f6owrpma7jehxwum8udbu.streamlit.app/">Live demo</a> · <a href="https://github.com/Nagesh0091/sentiment-analysis">Code</a></td>
+<td width="50%" align="center"><a href="https://github.com/Nagesh0091/EMOTIONS-DETECTION"><img src="assets/emotion.svg" alt="Emotion Detection" width="100%"></a><br><a href="https://emotions-detection-ncgxxdwka44zje2kehjptg.streamlit.app/">Live demo</a> · <a href="https://github.com/Nagesh0091/EMOTIONS-DETECTION">Code</a></td>
+</tr>
+</table>
+
+**Also live:** [FII/DII analytics](https://fii-dii-ds.streamlit.app/) · [Sensex prediction](https://slytherinsoul.streamlit.app/) · [Greeting card writer](https://greeting-cards.streamlit.app/)
+
+## Tech stack
+
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Machine learning and deep learning**<br>
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+**GenAI**<br>
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-0f766e?style=for-the-badge&logo=&logoColor=white)
+
+**Data and tools**<br>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-B8860B?style=for-the-badge&logo=powerbi&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+## Coding activity
+
+<div align="center">
+
+<img src="profile-3d-contrib/profile-night-green.svg" alt="3D view of my GitHub contributions" width="100%">
+
+<img src="https://streak-stats.demolab.com/?user=Nagesh0091&theme=tokyonight&hide_border=true" alt="GitHub streak">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nagesh0091&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%">
+
+</div>

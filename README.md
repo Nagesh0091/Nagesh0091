@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Nagesh Agrawal, Jr. Data Scientist and Project Mentor at ExcelR. Machine learning, NLP and GenAI." width="100%">
+<img src="banner.svg" alt="Nagesh Agrawal, Jr. Data Scientist and Project Mentor at ExcelR. Machine learning, NLP and GenAI." width="100%">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nagesh.agrawal0504.workers.dev/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nagesh-agrawal-3b0922260/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nageshagrawal0504@gmail.com)
 
@@ -14,12 +14,12 @@ I build machine learning, NLP and deep learning projects, and I mentor live data
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/Nagesh0091/CONTRACT_REVIEW_AGENT"><img src="assets/contract.svg" alt="Contract Review Agent" width="100%"></a><br><a href="https://github.com/Nagesh0091/CONTRACT_REVIEW_AGENT">Code</a></td>
-<td width="50%" align="center"><a href="https://github.com/Nagesh0091/FII_DII_DATA_COLLECTION"><img src="assets/fiidii.svg" alt="FII/DII Market Dashboard" width="100%"></a><br><a href="https://fii-dii.streamlit.app/">Live demo</a> · <a href="https://github.com/Nagesh0091/FII_DII_DATA_COLLECTION">Code</a></td>
+<td width="50%" align="center"><a href="https://github.com/Nagesh0091/CONTRACT_REVIEW_AGENT"><img src="contract.svg" alt="Contract Review Agent" width="100%"></a><br><a href="https://github.com/Nagesh0091/CONTRACT_REVIEW_AGENT">Code</a></td>
+<td width="50%" align="center"><a href="https://github.com/Nagesh0091/FII_DII_DATA_COLLECTION"><img src="fiidii.svg" alt="FII/DII Market Dashboard" width="100%"></a><br><a href="https://fii-dii.streamlit.app/">Live demo</a> · <a href="https://github.com/Nagesh0091/FII_DII_DATA_COLLECTION">Code</a></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/Nagesh0091/sentiment-analysis"><img src="assets/sentiment.svg" alt="Amazon Review Sentiment" width="100%"></a><br><a href="https://sentiment-analysis-4f6owrpma7jehxwum8udbu.streamlit.app/">Live demo</a> · <a href="https://github.com/Nagesh0091/sentiment-analysis">Code</a></td>
-<td width="50%" align="center"><a href="https://github.com/Nagesh0091/EMOTIONS-DETECTION"><img src="assets/emotion.svg" alt="Emotion Detection" width="100%"></a><br><a href="https://emotions-detection-ncgxxdwka44zje2kehjptg.streamlit.app/">Live demo</a> · <a href="https://github.com/Nagesh0091/EMOTIONS-DETECTION">Code</a></td>
+<td width="50%" align="center"><a href="https://github.com/Nagesh0091/sentiment-analysis"><img src="sentiment.svg" alt="Amazon Review Sentiment" width="100%"></a><br><a href="https://sentiment-analysis-4f6owrpma7jehxwum8udbu.streamlit.app/">Live demo</a> · <a href="https://github.com/Nagesh0091/sentiment-analysis">Code</a></td>
+<td width="50%" align="center"><a href="https://github.com/Nagesh0091/EMOTIONS-DETECTION"><img src="emotion.svg" alt="Emotion Detection" width="100%"></a><br><a href="https://emotions-detection-ncgxxdwka44zje2kehjptg.streamlit.app/">Live demo</a> · <a href="https://github.com/Nagesh0091/EMOTIONS-DETECTION">Code</a></td>
 </tr>
 </table>
 
